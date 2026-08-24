@@ -97,33 +97,9 @@ const MENU_DATA = [
     id: 'paket-ikan-mas',
     title: 'Paket Ikan Mas Arsik',
     category: 'paket',
-    price: 55000,
+    price: 50000,
     image: '/assets/paket_ikan_mas.jpeg',
     description: 'Nasi Putih + Ikan Mas Arsik khas Batak + Sayur Daun Ubi Tumbuk + Sambal + Teh Manis.'
-  },
-  {
-    id: 'paket-sop-panggang',
-    title: 'Paket Sop & Panggang Combo',
-    category: 'paket',
-    price: 60000,
-    image: '/assets/sop-panggang-daun_ubi.jpeg',
-    description: 'Nasi Putih + Babi Panggang + Sop Daging Babi hangat + Daun Ubi Tumbuk + Sambal Andaliman + Teh Manis.'
-  },
-  {
-    id: 'paket-sop-ikan-mas',
-    title: 'Paket Sop & Ikan Mas Combo',
-    category: 'paket',
-    price: 65000,
-    image: '/assets/sop-ikan_emas-daun_ubi.jpeg',
-    description: 'Nasi Putih + Ikan Mas Arsik + Sop Daging Babi hangat + Daun Ubi Tumbuk + Sambal + Teh Manis.'
-  },
-  {
-    id: 'paket-tanggo-sop',
-    title: 'Paket Tanggo & Sop Combo',
-    category: 'paket',
-    price: 60000,
-    image: '/assets/tanggo-sop-daun_ubi.jpeg',
-    description: 'Nasi Putih + Babi Tanggo-tanggo + Sop Daging Babi hangat + Daun Ubi Tumbuk + Sambal + Teh Manis.'
   },
 
   // MINUMAN
