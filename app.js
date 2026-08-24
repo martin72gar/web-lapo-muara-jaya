@@ -42,7 +42,7 @@ const MENU_DATA = [
     id: 'sop-alacarte',
     title: 'Sop Daging Babi',
     category: 'alacarte',
-    price: 30000,
+    price: 10000,
     image: '/assets/sop.jpeg',
     description: 'Sop kaldu babi hangat gurih yang dimasak dengan rempah tradisional, bertabur daun bawang, kentang, dan wortel.'
   },
@@ -50,7 +50,7 @@ const MENU_DATA = [
     id: 'daun-ubi-alacarte',
     title: 'Sayur Daun Ubi Tumbuk',
     category: 'alacarte',
-    price: 10000,
+    price: 5000,
     image: '/assets/daun_ubi.jpeg',
     description: 'Sayur daun ubi tumbuk khas Batak dimasak santan gurih dengan buah rimbang (tekokak) dan kecombrang wangi.'
   },
