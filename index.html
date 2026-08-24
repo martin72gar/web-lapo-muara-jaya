@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  
+  <!-- SEO Tags -->
+  <title>Lapo Muara Jaya - Kuliner Makanan Khas Batak Toba Otentik</title>
+  <meta name="description" content="Nikmati kelezatan masakan khas Batak Toba otentik di Lapo Muara Jaya. Menyajikan Babi Panggang, Saksang, Tanggo-tanggo, Ikan Mas Arsik, dan paket lengkap. Terima pesan antar!">
+  <meta name="keywords" content="Lapo Muara Jaya, masakan batak, kuliner batak, babi panggang, saksang, ikan mas arsik, tanggo-tanggo, lapo jakarta, pesan antar makanan batak">
+  <meta name="author" content="Lapo Muara Jaya">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lapo Muara Jaya - Kuliner Makanan Khas Batak Toba Otentik">
+  <meta property="og:description" content="Menyajikan hidangan khas Batak Toba berkualitas tinggi dengan bumbu warisan leluhur. Pesan antar sekarang!">
+  <meta property="og:image" content="/assets/lapo_muara_jaya.jpeg">
+
+  <!-- Fonts & Stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <script>
+    const savedTheme = localStorage.getItem('lapo_theme');
+    if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+  </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-text-gold">Lapo</span> Muara Jaya
+      </a>
+      
+      <nav class="nav-links" id="nav-links" aria-label="Navigasi Utama">
+        <a href="#home" class="nav-link active">Beranda</a>
+        <a href="#tentang" class="nav-link">Tentang Kami</a>
+        <a href="#menu" class="nav-link">Menu Kami</a>
+        <a href="#hubungi" class="nav-link">Hubungi</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Aktifkan mode gelap">
+          <svg class="icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 7.5A9 9 0 1 1 12 3z"></path>
+          </svg>
+          <svg class="icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+        </button>
+
+        <!-- Floating/Header Cart Button -->
+        <button class="cart-btn" id="open-cart-btn" aria-label="Buka Keranjang Belanja">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="8" cy="21" r="1"></circle>
+            <circle cx="19" cy="21" r="1"></circle>
+            <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>
+          </svg>
+          <span class="cart-badge" id="cart-count" aria-hidden="true">0</span>
+        </button>
+        
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Buka Menu Navigasi" aria-expanded="false" aria-controls="nav-links">
+          <svg class="icon burger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" y1="12" x2="20" y2="12" class="line-mid"></line>
+            <line x1="4" y1="6" x2="20" y2="6" class="line-top"></line>
+            <line x1="4" y1="18" x2="20" y2="18" class="line-bot"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="/assets/lapo_muara_jaya.jpeg" alt="Lapo Muara Jaya Banner" fetchpriority="high" class="hero-image">
+      <div class="hero-overlay"></div>
+    </div>
+    
+    <div class="hero-content container">
+      <span class="hero-badge">Cita Rasa Otentik Batak Toba</span>
+      <h1 class="hero-title">Lapo Muara Jaya</h1>
+      <p class="hero-subtitle">Menyajikan hidangan legendaris khas Batak Toba dengan bumbu rempah asli dan resep warisan leluhur. Segar, gurih, dan siap diantar langsung ke depan pintu rumah Anda!</p>
+      
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary btn-lg">Lihat Menu Kami</a>
+        <button class="btn btn-secondary btn-lg" id="hero-order-btn">Pesan Antar Sekarang</button>
+      </div>
+
+      <div class="hero-features">
+        <div class="hero-feature-item">
+          <div class="feature-icon-wrapper">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <div class="feature-text">
+            <h3>Bahan Berkualitas</h3>
+            <p>Daging & bumbu segar pilihan setiap hari</p>
+          </div>
+        </div>
+        <div class="hero-feature-item">
+          <div class="feature-icon-wrapper">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13"></rect>
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+              <circle cx="5.5" cy="18.5" r="2.5"></circle>
+              <circle cx="18.5" cy="18.5" r="2.5"></circle>
+            </svg>
+          </div>
+          <div class="feature-text">
+            <h3>Pesan Antar Cepat</h3>
+            <p>Dikirim hangat lewat kurir kami / ojek online</p>
+          </div>
+        </div>
+        <div class="hero-feature-item">
+          <div class="feature-icon-wrapper">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+          </div>
+          <div class="feature-text">
+            <h3>100% Rasa Asli</h3>
+            <p>Resep turun-temurun khas Tapanuli Utara</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang Section -->
+  <section class="about section-padding" id="tentang">
+    <div class="container grid-2">
+      <div class="about-image-wrapper">
+        <div class="about-image-card">
+          <img src="/assets/paket_panggang.jpeg" alt="Paket Babi Panggang Khas Batak" loading="lazy" class="about-img main-img">
+          <div class="about-tag">
+            <span class="tag-title">Sejak Dahulu</span>
+            <span class="tag-desc">Menjaga Kualitas Rasa</span>
+          </div>
+        </div>
+        <div class="about-image-small">
+          <img src="/assets/ikan_mas.jpeg" alt="Ikan Mas Arsik Batak" loading="lazy" class="about-img sub-img">
+        </div>
+      </div>
+      
+      <div class="about-content">
+        <span class="section-badge">Warisan Kuliner Toba</span>
+        <h2 class="section-title">Kelezatan Tradisi Batak yang Autentik</h2>
+        <p class="about-text">Selamat datang di <strong>Lapo Muara Jaya</strong>. Kami bangga dapat melestarikan dan menyajikan ragam kuliner khas Batak Toba yang otentik di tengah-tengah masyarakat. Dimasak langsung dengan bumbu rempah pilihan seperti andaliman, kecombrang, asam gelugur, dan bawang batak asli yang didatangkan langsung dari tanah Tapanuli.</p>
+        <p class="about-text">Setiap masakan kami diproses dengan standar kebersihan tinggi untuk memastikan kelezatan yang tiada tara. Dari Babi Panggang garing gurih, Saksang bumbu gurih beraroma kental, hingga Ikan Mas Arsik tradisional yang lembut kaya bumbu khas.</p>
+        
+        <div class="about-stats">
+          <div class="stat-item">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Bumbu Rempah Asli</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">15+</span>
+            <span class="stat-label">Pilihan Menu</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">Ribuan</span>
+            <span class="stat-label">Pelanggan Puas</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu section-padding" id="menu">
+    <div class="container text-center">
+      <span class="section-badge">Pilihan Menu Lapo</span>
+      <h2 class="section-title">Nikmati Hidangan Favorit Anda</h2>
+      <p class="section-subtitle">Pilih hidangan ala carte lezat atau paket lengkap praktis untuk santap sendiri maupun bersama keluarga tercinta.</p>
+      
+      <!-- Menu Tabs -->
+      <div class="menu-tabs" role="tablist" aria-label="Kategori Menu">
+        <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="menu-grid" data-category="semua">Semua Menu</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="menu-grid" data-category="paket">Paket Lengkap</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="menu-grid" data-category="alacarte">Ala Carte (Satuan)</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="menu-grid" data-category="minuman">Sayur & Minuman</button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid" id="menu-grid">
+        <!-- Menu items will be generated dynamically by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Section -->
+  <section class="cta section-padding">
+    <div class="cta-bg-overlay"></div>
+    <div class="container cta-content text-center">
+      <h2>Ingin Menikmati Hidangan di Rumah?</h2>
+      <p>Lapo Muara Jaya melayani pemesanan antar (delivery) langsung ke lokasi Anda. Cukup pesan lewat website ini, pesanan akan kami proses dan kirimkan dalam kondisi hangat dan segar melalui kurir WhatsApp.</p>
+      <div class="cta-buttons">
+        <a href="#menu" class="btn btn-primary btn-lg">Pesan Sekarang</a>
+        <a href="https://wa.me/6281213669297" target="_blank" rel="noopener" class="btn btn-outline-light btn-lg">
+          <svg class="icon inline-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.859-4.42 9.863-9.864.002-2.637-1.023-5.116-2.887-6.98-1.864-1.865-4.343-2.891-6.984-2.892-5.445 0-9.866 4.418-9.87 9.863-.002 1.785.474 3.526 1.38 5.07L1.882 22.03l6.233-1.636z"/>
+          </svg>
+          Hubungi via WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hubungi Section (Contact) -->
+  <section class="contact section-padding" id="hubungi">
+    <div class="container">
+      <div class="grid-2">
+        <div class="contact-info">
+          <span class="section-badge">Hubungi Kami</span>
+          <h2 class="section-title">Lapo Muara Jaya</h2>
+          <p class="contact-desc">Ada pertanyaan mengenai ketersediaan menu, katering acara, atau rute pengiriman? Jangan ragu untuk menghubungi kami melalui kontak di bawah ini.</p>
+          
+          <div class="contact-details">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="contact-text">
+                <h3>Nomor Telepon & WhatsApp</h3>
+                <p><a href="https://wa.me/6281213669297" target="_blank" rel="noopener">0812-1366-9297</a> (CS 1)</p>
+                <p><a href="https://wa.me/62811987405" target="_blank" rel="noopener">0811-987-405</a> (CS 2)</p>
+              </div>
+            </div>
+            
+            <div class="contact-card">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-text">
+                <h3>Lokasi Restoran</h3>
+                <p><a href="https://maps.app.goo.gl/umJXhgVLrdWR4Rzw6" target="_blank" rel="noopener" style="font-weight: 700; color: var(--primary);">Lapo Muara Jaya</a></p>
+                <span class="subtext" style="margin-bottom: 8px; display: block;">Melayani pesan antar untuk wilayah Semper, Cilincing, Kelapa Gading dan sekitarnya.</span>
+                <a href="https://maps.app.goo.gl/umJXhgVLrdWR4Rzw6" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: var(--radius-sm); box-shadow: none;">Lihat di Google Maps &rarr;</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <div class="contact-text">
+                <h3>Jam Operasional</h3>
+                <p>Setiap Hari: 10:00 - 21:00 WIB</p>
+                <span class="subtext">Pemesanan online terakhir jam 20:30 WIB.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <div class="direct-order-box">
+            <h3>Pesan Antar Instan</h3>
+            <p>Untuk memesan makanan secara praktis, silakan tambahkan menu makanan ke dalam keranjang lalu selesaikan pemesanan melalui tombol keranjang di atas.</p>
+            <a href="#menu" class="btn btn-primary btn-block text-center">Buka Menu Lapo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h2>Lapo Muara Jaya</h2>
+        <p>Kuliner Khas Batak Toba dengan bumbu otentik berkualitas premium. Siap melayani makan di tempat maupun pesan antar.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Tautan Pintas</h3>
+        <ul>
+          <li><a href="#home">Beranda</a></li>
+          <li><a href="#tentang">Tentang Kami</a></li>
+          <li><a href="#menu">Menu Lapo</a></li>
+          <li><a href="#hubungi">Hubungi Kami</a></li>
+        </ul>
+      </div>
+      <div class="footer-contacts">
+        <h3>Kontak Pesan Antar</h3>
+        <p>Hubungi WhatsApp kami:</p>
+        <p class="footer-phone"><a href="https://wa.me/6281213669297" target="_blank" rel="noopener">0812-1366-9297</a></p>
+        <p class="footer-phone"><a href="https://wa.me/62811987405" target="_blank" rel="noopener">0811-987-405</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">
+      <p>&copy; 2026 Lapo Muara Jaya. Hak Cipta Dilindungi. Masakan Khas Batak Toba.</p>
+    </div>
+  </footer>
+
+  <!-- SHOPPING CART DIALOG (MODAL DRAWER) -->
+  <dialog id="cart-dialog" class="cart-dialog" closedby="any" aria-labelledby="cart-dialog-title">
+    <div class="dialog-wrapper">
+      <div class="dialog-header">
+        <h2 id="cart-dialog-title">Keranjang Belanja</h2>
+        <button id="close-cart-btn" class="close-btn" aria-label="Tutup Keranjang">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="dialog-body">
+        <!-- Cart Items List -->
+        <div class="cart-items-container" id="cart-items-list">
+          <!-- Dynamically populated by JS -->
+          <div class="empty-cart-message">
+            <svg class="empty-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="8" cy="21" r="1"></circle>
+              <circle cx="19" cy="21" r="1"></circle>
+              <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>
+            </svg>
+            <p>Keranjang belanja Anda masih kosong.</p>
+            <a href="#menu" class="btn btn-primary" id="start-shopping-btn">Lihat Menu</a>
+          </div>
+        </div>
+
+        <!-- Checkout Form (only visible if items in cart) -->
+        <form class="checkout-form" id="checkout-form" style="display: none;">
+          <h3>Formulir Pengiriman</h3>
+          
+          <div class="form-group">
+            <label for="input-name">Nama Lengkap *</label>
+            <input type="text" id="input-name" required placeholder="Masukkan nama penerima">
+          </div>
+
+          <div class="form-group">
+            <label for="input-phone">Nomor HP/WhatsApp *</label>
+            <input type="tel" id="input-phone" required placeholder="Contoh: 0812XXXXXXXX">
+          </div>
+
+          <div class="form-group">
+            <label for="input-address">Alamat Lengkap Pengiriman *</label>
+            <textarea id="input-address" required placeholder="Masukkan alamat lengkap rumah/kantor beserta detail patokan" rows="3"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="input-notes">Catatan Pesanan (Opsional)</label>
+            <textarea id="input-notes" placeholder="Contoh: Bumbu dipisah, tanpa cabe, kuah sop agak banyak" rows="2"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label>Pilih CS WhatsApp Penerima *</label>
+            <div class="radio-group">
+              <label class="radio-label">
+                <input type="radio" name="cs-number" value="081213669297" checked>
+                <span>CS 1 - 081213669297 (Direkomendasikan)</span>
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="cs-number" value="0811987405">
+                <span>CS 2 - 0811987405</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="cart-summary">
+            <div class="summary-line">
+              <span>Subtotal Makanan</span>
+              <span id="summary-subtotal">Rp 0</span>
+            </div>
+            <div class="summary-line">
+              <span>Biaya Pengiriman</span>
+              <span id="summary-shipping">Dihitung di WA</span>
+            </div>
+            <hr class="summary-divider">
+            <div class="summary-line total">
+              <span>Total Estimasi</span>
+              <span id="summary-total">Rp 0</span>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-success btn-block checkout-submit-btn">
+            <svg class="icon inline-icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.859-4.42 9.863-9.864.002-2.637-1.023-5.116-2.887-6.98-1.864-1.865-4.343-2.891-6.984-2.892-5.445 0-9.866 4.418-9.87 9.863-.002 1.785.474 3.526 1.38 5.07L1.882 22.03l6.233-1.636z"/>
+            </svg>
+            Kirim Pesanan via WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Scripts -->
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
